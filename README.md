@@ -2,7 +2,7 @@
 
 **Software engineer and robotics researcher.** I build backend systems and AI tooling in production, and autonomous robots that inspect nuclear facilities.
 
-- 🍕 **Backend software engineer at Domino's:** Java/Spring Boot, Python and C#/.NET services on AWS. I built internal Claude API tools used by 60+ engineers and a CI workflow that cut 30 minutes to 2 hours off every pull request.
+- 🍕 **Backend software engineer at Domino's:** Java/Spring Boot, Python and C#/.NET services on AWS.
 - 🤖 **Graduate researcher at the University of Michigan AIMS Lab:** I lead the software for an autonomous quadruped that patrols nuclear engineering labs, reaching 47 of 47 navigation goals with ±1.2 to 4.3 cm return repeatability.
 - 🎓 M.S. in Nuclear Engineering & Radiological Sciences (University of Michigan) · B.S. in Computer Science (Eastern Michigan University)
 - 📍 Ann Arbor, MI · 🗣️ English, Ukrainian, Russian
